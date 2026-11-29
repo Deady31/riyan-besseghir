@@ -16,7 +16,7 @@ const recruiterFiles = recruiterChunk
       ...new Set(
         [...readFileSync(new URL(`assets/${recruiterChunk}`, dist), 'utf8').matchAll(/from"\.\/([^"]+\.js)"/g)]
           .map((m) => m[1])
-          .filter((f) => !/^(index|jsx-runtime)-/.test(f)),
+          .filter((f) => !/^(index|jsx-runtime|rolldown-runtime|react-vendor)-/.test(f)),
       ),
     ].map((f) => `/assets/${f}`)
   : []

@@ -1,9 +1,9 @@
-import { PROJECTS } from './projects'
+import { PROJECT_COUNT } from './projectCount'
 
 /** Les chapitres de l'accueil, dans l'ordre de la page : une seule liste pour le menu et le rail de gauche. */
 export const CHAPTERS = [
   { id: 'top', fr: 'Intro', en: 'Intro' },
-  { id: 'morph', fr: String(PROJECTS.length), en: String(PROJECTS.length) },
+  { id: 'morph', fr: String(PROJECT_COUNT), en: String(PROJECT_COUNT) },
   { id: 'deck', fr: 'Le deck', en: 'The deck' },
   { id: 'impact', fr: 'Impact', en: 'Impact' },
   { id: 'hauts-faits', fr: 'Hackathon IA', en: 'AI hackathon' },

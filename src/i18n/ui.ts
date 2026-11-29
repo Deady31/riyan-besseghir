@@ -1,8 +1,8 @@
 import type { Lang } from './LangProvider'
-import { PROJECTS } from '../data/projects'
+import { PROJECT_COUNT } from '../data/projectCount'
 
 /** Nombre de projets du site : les textes le citent, il ne doit jamais être écrit à la main. */
-const N = PROJECTS.length
+const N = PROJECT_COUNT
 
 export type Title = readonly [string, string, string?]
 
