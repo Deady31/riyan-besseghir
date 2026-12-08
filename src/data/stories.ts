@@ -667,6 +667,53 @@ export const STORIES: Record<string, Pair> = {
     },
   },
 
+  'kit-vibecoding': {
+    fr: {
+      period: 'Déc. 2026',
+      why: `Une équipe d’audit réutilisable : la même relecture (sécurité, backend, base de données, frontend, infra, QA) disponible dans tous mes projets avec une seule commande.`,
+      how: [
+        `Six agents reviewers en lecture seule : sécurité, backend, base de données, frontend, infra et QA.`,
+        `La commande /audit détecte la stack, lance les outils installés (gitleaks, semgrep, npm audit, tsc, eslint…), puis les six agents en parallèle.`,
+        `Elle fusionne les résultats, vérifie chaque point critique avant de le retenir et écrit un AUDIT.md : verdict PRÊT, PRÊT SOUS RÉSERVE ou NON PRÊT, problèmes classés par gravité, plan de correction.`,
+        `Des modèles pour démarrer un projet : CLAUDE.md, CI GitHub Actions, hook pre-commit qui bloque secrets et tests rouges, .env.example.`,
+        `Un installateur PowerShell, global ou par projet, qui n’écrase jamais sans -Force.`,
+      ],
+      decisions: [
+        `Lecture seule : aucun agent ne modifie le code, et /audit ne corrige rien sans accord explicite.`,
+        `Preuve avant promesse : chaque problème cite un fichier:ligne ou une sortie d’outil.`,
+        `Jamais d’affichage de secret : la valeur trouvée est masquée.`,
+        `Un outil absent n’est pas une erreur : il est signalé dans « Non vérifié ».`,
+      ],
+      proof: [
+        { label: 'Agents d’audit', value: '6' },
+        { label: 'Modèles fournis', value: '4' },
+      ],
+      next: `Un agent ne remplace pas un humain pour l’authentification, les paiements et les données sensibles : relecture ou pentest en plus.`,
+    },
+    en: {
+      period: 'Dec 2026',
+      why: `A reusable audit team: the same review (security, backend, database, frontend, infra, QA) available in all my projects with a single command.`,
+      how: [
+        `Six read-only reviewer agents: security, backend, database, frontend, infra and QA.`,
+        `The /audit command detects the stack, runs the installed tools (gitleaks, semgrep, npm audit, tsc, eslint…), then the six agents in parallel.`,
+        `It merges the results, checks each critical point before keeping it, and writes an AUDIT.md: verdict READY, READY WITH RESERVATIONS or NOT READY, issues ranked by severity, a fix plan.`,
+        `Templates to start a project: CLAUDE.md, GitHub Actions CI, a pre-commit hook that blocks secrets and failing tests, .env.example.`,
+        `A PowerShell installer, global or per project, that never overwrites without -Force.`,
+      ],
+      decisions: [
+        `Read-only: no agent edits the code, and /audit fixes nothing without explicit approval.`,
+        `Proof before promise: every issue cites a file:line or a tool output.`,
+        `Secrets are never displayed: any value found is masked.`,
+        `A missing tool is not an error: it is reported under “Not verified”.`,
+      ],
+      proof: [
+        { label: 'Audit agents', value: '6' },
+        { label: 'Templates provided', value: '4' },
+      ],
+      next: `An agent does not replace a human for authentication, payments and sensitive data: add a human review or a pentest.`,
+    },
+  },
+
   'one-piece': {
     fr: {
       period: '4 → 5 oct. 2026',

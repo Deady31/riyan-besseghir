@@ -107,6 +107,21 @@ export const PROJECTS: Project[] = [
     highlight: 'Nouveau',
   },
   {
+    id: 'kit-vibecoding',
+    title: 'Kit Vibecoding Pro',
+    tagline: 'Une équipe d’audit prête à l’emploi pour mes projets.',
+    description:
+      'Six agents reviewers en lecture seule (sécurité, backend, base de données, frontend, infra, QA), une commande /audit qui les lance en parallèle et écrit un rapport AUDIT.md classé par gravité, plus des modèles : CLAUDE.md, CI GitHub Actions, hook pre-commit et .env.example.',
+    category: 'ia',
+    stack: ['Claude Code', 'PowerShell', 'GitHub Actions', 'Markdown'],
+    status: 'Livré',
+    shots: [
+      shot('code-kit-vibecoding-readme', 'README du Kit Vibecoding Pro : contenu, installation et cycle de travail'),
+      shot('code-kit-vibecoding-install', 'Script install.ps1 du Kit Vibecoding Pro : installation globale ou par projet'),
+    ],
+    highlight: 'Audit',
+  },
+  {
     id: 'rag-converteo',
     title: 'Copilote RAG Converteo',
     tagline: 'Retrouver une mission passée en une question.',

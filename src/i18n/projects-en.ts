@@ -51,6 +51,10 @@ export const PROJECTS_EN: Record<string, Override> = {
     tagline: 'Regional bus times in Haute-Garonne, in one sentence.',
     description: 'Concept of an AI assistant inside the regional transport app: next departures and direct trips in plain language, stop search tolerant to typos, abbreviations and phonetics. Unofficial concept.',
   },
+  'kit-vibecoding': {
+    tagline: 'A ready-to-use audit team for my projects.',
+    description: 'Six read-only reviewer agents (security, backend, database, frontend, infra, QA), an /audit command that runs them in parallel and writes an AUDIT.md report ranked by severity, plus templates: CLAUDE.md, GitHub Actions CI, a pre-commit hook and .env.example.',
+  },
   'rag-converteo': {
     title: 'Converteo RAG copilot',
     tagline: 'Find a past engagement with one question.',
