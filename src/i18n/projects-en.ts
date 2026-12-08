@@ -125,6 +125,10 @@ export const PROJECTS_EN: Record<string, Override> = {
     tagline: 'A noir thriller set to jazz.',
     description: 'A neo-noir pixel-art roguelike: a detective crosses three districts ruled by Big Sal’s clan. Signature mechanic, “the Swing”: shooting, dashing or reloading on the beat of the music (even your own tracks) fills a gauge that triggers the Solo.',
   },
+  'grimoire-gambit': {
+    tagline: 'An addictive casino game for fans of the genre.',
+    description: 'A pixel-art roguelike slot machine set in an alchemist’s workshop: a 5×3 grid pulled by a lever, patterns that give points and a multiplier, a quota to reach each round, and a shop of relics, scrolls and elixirs to build your run.',
+  },
   'one-piece': {
     title: 'One Piece Gigant Battle 2, in French',
     tagline: 'A Japan-only DS game, now playable in French.',

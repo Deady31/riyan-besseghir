@@ -632,6 +632,41 @@ export const STORIES: Record<string, Pair> = {
     },
   },
 
+  'grimoire-gambit': {
+    fr: {
+      period: '8 déc. 2026',
+      why: `Un jeu de casino addictif, pensé pour les amateurs du genre : des tirages courts, un quota à battre, l’envie de relancer.`,
+      how: [
+        `Une grille 5 colonnes × 3 lignes tirée au levier : les motifs (lignes de 3, 4, 5, verticales, formes) donnent des points de base et du multiplicateur.`,
+        `Chaque manche demande d’atteindre un quota avec un nombre de spins limité ; un palier compte 3 manches, la dernière étant un boss.`,
+        `Entre deux manches, l’Atelier alchimique propose des reliques (8 équipées au maximum), des parchemins, des élixirs et des sceaux d’aimant pour faire évoluer la run.`,
+        `La Surchauffe double les gains, mais trois crânes maudits déclenchent une Implosion.`,
+      ],
+      proof: [
+        { label: 'Symboles', value: '8' },
+        { label: 'Reliques', value: '17' },
+        { label: 'Boss', value: '5' },
+      ],
+      next: `Jeu en développement, jouable seulement en local : pas encore de version en ligne ni de playtests.`,
+    },
+    en: {
+      period: 'Dec 8, 2026',
+      why: `An addictive casino game made for fans of the genre: short spins, a quota to beat, and the urge to go again.`,
+      how: [
+        `A 5-column × 3-row grid pulled with a lever: patterns (lines of 3, 4, 5, verticals, shapes) give base points and a multiplier.`,
+        `Each round asks you to reach a quota within a limited number of spins; a tier has 3 rounds, the last one being a boss.`,
+        `Between rounds, the Alchemist’s Workshop offers relics (8 equipped at most), scrolls, elixirs and magnet seals to shape the run.`,
+        `Overheat doubles winnings, but three cursed skulls trigger an Implosion.`,
+      ],
+      proof: [
+        { label: 'Symbols', value: '8' },
+        { label: 'Relics', value: '17' },
+        { label: 'Bosses', value: '5' },
+      ],
+      next: `Game in development, playable locally only: no online version or playtests yet.`,
+    },
+  },
+
   'one-piece': {
     fr: {
       period: '4 → 5 oct. 2026',

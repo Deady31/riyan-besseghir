@@ -1,3 +1,4 @@
+import { PROJECT_COUNT } from '../data/projectCount'
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
 
 export type Lang = 'fr' | 'en'
@@ -27,8 +28,8 @@ export function LangProvider({ children }: { children: ReactNode }) {
     document.querySelector('meta[name="description"]')?.setAttribute(
       'content',
       lang === 'fr'
-        ? 'Riyan Besseghir, AI Product Manager. Agents IA en production, prototypes livrés en hackathon, 35 projets construits.'
-        : 'Riyan Besseghir, AI Product Manager. AI agents in production, hackathon prototypes shipped, 35 projects built.',
+        ? `Riyan Besseghir, AI Product Manager. Agents IA en production, prototypes livrés en hackathon, ${PROJECT_COUNT} projets construits.`
+        : `Riyan Besseghir, AI Product Manager. AI agents in production, hackathon prototypes shipped, ${PROJECT_COUNT} projects built.`,
     )
   }, [lang])
 

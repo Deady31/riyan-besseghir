@@ -277,6 +277,21 @@ export const PROJECTS: Project[] = [
     highlight: 'Jeu',
   },
   {
+    id: 'grimoire-gambit',
+    title: 'Grimoire Gambit',
+    tagline: 'Un jeu de casino addictif pour les amateurs du genre.',
+    description:
+      'Machine à sous roguelike en pixel art dans un atelier d’alchimiste : une grille 5×3 tirée au levier, des motifs qui donnent points et multiplicateur, un quota à atteindre par manche et une boutique de reliques, parchemins et élixirs pour construire sa run.',
+    category: 'jeux',
+    stack: ['Godot 4', 'GDScript'],
+    status: 'En développement',
+    shots: [
+      shot('godot-grimoire-gambit-jeu', 'Écran de jeu de Grimoire Gambit : la machine à sous alchimique après un spin gagnant'),
+      shot('godot-grimoire-gambit-boutique', 'L’Atelier alchimique de Grimoire Gambit : reliques, parchemin, élixir et sceau d’aimant à acheter'),
+    ],
+    highlight: 'Jeu',
+  },
+  {
     id: 'one-piece',
     title: 'One Piece Gigant Battle 2 en français',
     tagline: 'Un jeu DS sorti uniquement au Japon, désormais en français.',

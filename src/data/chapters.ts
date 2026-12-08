@@ -6,7 +6,7 @@ export const CHAPTERS = [
   { id: 'morph', fr: String(PROJECT_COUNT), en: String(PROJECT_COUNT) },
   { id: 'deck', fr: 'Le deck', en: 'The deck' },
   { id: 'impact', fr: 'Impact', en: 'Impact' },
-  { id: 'hauts-faits', fr: 'Hackathon IA', en: 'AI hackathon' },
+  { id: 'hauts-faits', fr: 'Hackathons IA', en: 'AI hackathons' },
   { id: 'studio', fr: 'Builder', en: 'Builder' },
   { id: 'demo', fr: 'Démo FOODER', en: 'FOODER demo' },
   { id: 'ia', fr: 'Agents IA', en: 'AI agents' },
