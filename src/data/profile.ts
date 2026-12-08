@@ -79,7 +79,8 @@ const CONTENT = {
           photoAlt: 'Les équipes et les organisateurs du Hackathon IA en Santé réunis devant l’écran de présentation, à la Clinique Pasteur',
           wide: true,
           note: 'Preuve de concept réalisée en hackathon : Veillance est un produit fictif, pas un dispositif médical. Il ne pose aucun diagnostic et n’a pas été validé cliniquement.',
-          link: { href: 'https://ais-pre-orxvs7igdczqxezm5lg2tm-425045716594.europe-west2.run.app', label: 'Voir le site Veillance' } as { href: string; label: string } | undefined,
+          link: { href: 'https://deady31.github.io/Pr-sentation-Veillance/', label: 'Voir le site Veillance' } as { href: string; label: string } | undefined,
+          code: { href: 'https://github.com/Deady31/Pr-sentation-Veillance', label: 'Voir le code sur GitHub' } as { href: string; label: string } | undefined,
           shots: [
             { src: '/media/hauts-faits/veillance-chambre.webp', alt: 'Rendu du boîtier mural Veillance fixé dans une chambre d’hôpital, avec son stylet magnétique marqué du numéro de chambre', caption: 'En chambre : boîtier encastré, stylet chargé par contact magnétique' },
             { src: '/media/hauts-faits/veillance-site.webp', alt: 'Page d’accueil du site de lancement de Veillance : le boîtier mural sur fond noir', caption: 'Le site de lancement, réalisé en entier' },
@@ -106,6 +107,7 @@ const CONTENT = {
           wide: false,
           note: 'Prototype étudiant non officiel : site et appli reproduits pour la démo, données et clients fictifs, aucune action bancaire réelle.',
           link: undefined as { href: string; label: string } | undefined,
+          code: undefined as { href: string; label: string } | undefined,
           shots: [
             { src: '/media/hauts-faits/bpce-assistant-ouvert.webp', alt: 'L’assistant IA ouvert sur la page « Ouvrir un compte » du site, avec ses parcours guidés', caption: 'Sur le site : l’assistant propose des parcours guidés' },
             { src: '/media/hauts-faits/bpce-assistant-accessibilite.webp', alt: 'Le panneau d’accessibilité de l’assistant : taille du texte, couleurs, police, langage simplifié', caption: 'Accessibilité : texte, couleurs, police, langage simplifié' },
@@ -183,7 +185,8 @@ const CONTENT = {
           photoAlt: 'Teams and organisers of the AI in Health hackathon gathered in front of the presentation screen at Clinique Pasteur',
           wide: true,
           note: 'Proof of concept built at a hackathon: Veillance is a fictional product, not a medical device. It makes no diagnosis and has not been clinically validated.',
-          link: { href: 'https://ais-pre-orxvs7igdczqxezm5lg2tm-425045716594.europe-west2.run.app', label: 'Visit the Veillance site' } as { href: string; label: string } | undefined,
+          link: { href: 'https://deady31.github.io/Pr-sentation-Veillance/', label: 'Visit the Veillance site' } as { href: string; label: string } | undefined,
+          code: { href: 'https://github.com/Deady31/Pr-sentation-Veillance', label: 'See the code on GitHub' } as { href: string; label: string } | undefined,
           shots: [
             { src: '/media/hauts-faits/veillance-chambre.webp', alt: 'Render of the Veillance wall unit mounted in a hospital room, with its magnetic stylus showing the room number', caption: 'In the room: flush-mounted unit, stylus charged by magnetic contact' },
             { src: '/media/hauts-faits/veillance-site.webp', alt: 'Home page of the Veillance launch website: the wall unit on a black background', caption: 'The launch website, built end to end' },
@@ -210,6 +213,7 @@ const CONTENT = {
           wide: false,
           note: 'Unofficial student prototype: site and app recreated for the demo, fictional data and customers, no real banking action.',
           link: undefined as { href: string; label: string } | undefined,
+          code: undefined as { href: string; label: string } | undefined,
           shots: [
             { src: '/media/hauts-faits/bpce-assistant-ouvert.webp', alt: 'The AI assistant open on the “Open an account” page of the site, with its guided flows', caption: 'On the site: the assistant offers guided flows' },
             { src: '/media/hauts-faits/bpce-assistant-accessibilite.webp', alt: 'The assistant’s accessibility panel: text size, colours, font, simplified language', caption: 'Accessibility: text, colours, font, simplified language' },

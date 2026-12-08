@@ -105,11 +105,16 @@ function HackathonBlock({ h }: { h: Hackathon }) {
               ))}
             </ul>
             <p className="mt-6 leading-relaxed text-mist">{h.outcome}</p>
-            {h.link && (
-              <a href={h.link.href} target="_blank" rel="noopener noreferrer" className="sticker bg-lemon mt-6 inline-block">
-                {h.link.label} ↗
-              </a>
-            )}
+            <div className="mt-6 flex flex-wrap gap-3">
+              {[h.link, h.code].map(
+                (l) =>
+                  l && (
+                    <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer" className="sticker bg-lemon inline-block">
+                      {l.label} ↗
+                    </a>
+                  ),
+              )}
+            </div>
           </div>
         </div>
       </div>
