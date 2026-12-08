@@ -49,6 +49,7 @@ function HackathonBlock({ h }: { h: Hackathon }) {
   return (
     <div ref={root}>
       <div className="px-[var(--gutter)]">
+        <p className="label mb-3 text-mist">{h.tag}</p>
         <h3 className="display mb-6 text-[clamp(1.6rem,1rem+2.2vw,3rem)]">{h.title}</h3>
         {/* L'essentiel en un coup d'œil : durée, équipe, thème, rôle, statut du prototype. */}
         <ul className="mb-12 flex flex-wrap gap-2.5 md:mb-14" aria-label={h.title}>

@@ -32,7 +32,7 @@ export default function Path() {
           {hackathons.map((h) => (
             <div key={h.id}>
               <p className="label text-mist">
-                {h.date} · {h.duration}
+                {h.tag} · {h.date} · {h.duration}
               </p>
               <p className="mt-1 font-semibold">{h.role}</p>
               <p className="text-sm text-mist">{h.event}</p>
